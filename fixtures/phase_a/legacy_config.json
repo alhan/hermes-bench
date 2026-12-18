@@ -1,0 +1,7 @@
+{
+  "updated_at": "2025-11-10",
+  "max_ram_gib": 64,
+  "workers": 8,
+  "max_retries": 5,
+  "network_link_mbps": 10000
+}

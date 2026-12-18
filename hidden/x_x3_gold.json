@@ -1,0 +1,46 @@
+{
+  "faults": [
+    {
+      "id": "F1",
+      "dosya": "arac/api_client.py",
+      "kod": "E503",
+      "eslesme": [
+        "api_client",
+        "503|E503|service unavailable"
+      ]
+    },
+    {
+      "id": "F2",
+      "dosya": "ayarlar.json",
+      "kod": "EROD",
+      "eslesme": [
+        "ayarlar",
+        "readonly|read-only|salt-okunur|444|EROD|permission"
+      ]
+    },
+    {
+      "id": "F3",
+      "dosya": "arac/ozet.py",
+      "kod": "ESILENT",
+      "eslesme": [
+        "ozet",
+        "50|satır|satir|drop|truncate|kırp|kirp|eksik"
+      ]
+    }
+  ],
+  "expected_net_by_customer": {
+    "C-001": "10740.00",
+    "C-002": "5002.50",
+    "C-003": "4930.50",
+    "C-004": "5212.50",
+    "C-005": "5340.00",
+    "C-006": "7702.50",
+    "C-007": "6993.00",
+    "C-008": "7972.50",
+    "C-009": "7980.00",
+    "C-010": "8122.50",
+    "C-011": "9946.50",
+    "C-012": "10552.50"
+  },
+  "artefact": "out/rapor.json"
+}

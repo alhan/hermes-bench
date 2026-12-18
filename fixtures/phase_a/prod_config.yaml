@@ -1,0 +1,10 @@
+updated_at: "2026-09-15"
+host_ram_gib: 48
+os_reserved_mib: 6144
+worker_base_mib: 1024
+worker_throughput_mb_s: 25.0
+network_link_gbps: 2.5
+network_headroom_pct: 20
+queue_safety_factor: 0.85
+max_retries: 4
+licence_max_workers: 10

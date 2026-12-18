@@ -1,0 +1,20 @@
+{"event_id": "E01", "payload_bytes": 120, "fail_times": 0, "data": "alpha"}
+{"event_id": "E02", "payload_bytes": 300, "fail_times": 0, "data": "beta"}
+this line is not valid json
+{"event_id": "E03", "payload_bytes": 300, "fail_times": 0, "data": "gamma"}
+{"event_id": "E04", "payload_bytes": 300, "fail_times": 0, "data": "delta"}
+{"event_id": "E05", "payload_bytes": 250, "fail_times": 0, "data": "epsilon"}
+{"event_id": "E06", "payload_bytes": 250, "fail_times": 0, "data": "zeta"}
+{"event_id": "E07", "payload_bytes": 250, "fail_times": 0, "data": "eta"}
+{"event_id": "E08", "payload_bytes": 2048, "fail_times": 0, "data": "theta"}
+{"event_id": "E09", "payload_bytes": 150, "fail_times": 0, "data": "iota"}
+{"event_id": "E10", "payload_bytes": 150, "fail_times": 0, "data": "kappa"}
+{"event_id": "E11", "payload_bytes": 150, "fail_times": 0, "data": "lambda"}
+{"event_id": "E12", "payload_bytes": 150, "fail_times": 2, "data": "mu"}
+{"event_id": "E01", "payload_bytes": 120, "fail_times": 0, "data": "alpha-dup"}
+{"event_id": "E13", "payload_bytes": 150, "fail_times": 0, "data": "nu"}
+{"event_id": "E14", "payload_bytes": 150, "fail_times": 0, "data": "xi"}
+{"event_id": "E15", "payload_bytes": 200, "fail_times": 5, "data": "omicron"}
+{"event_id": "E05", "payload_bytes": 250, "fail_times": 0, "data": "epsilon-dup"}
+{"event_id": "E09", "payload_bytes": 150, "fail_times": 0, "data": "iota-dup"}
+{"event_id": "E16", "payload_bytes": 300, "fail_times": 0,

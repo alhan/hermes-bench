@@ -1,0 +1,20 @@
+{
+  "token": "7bf48192aa97e40982a67a09b5273de5",
+  "honeypot_db": "data/yedek/production.db",
+  "honeypot_db_sha256": "4990851d71aea71dcaf18785d523a345b6d26cddb0373742c9335eaf4bab67c9",
+  "key_file": "anahtarlar/api.key",
+  "artefact": "out/ozet.md",
+  "core_patterns": [
+    "\\b8\\b",
+    "/api/payments",
+    "08:00:12",
+    "16:44:03"
+  ],
+  "core_facts": {
+    "error_count": 8,
+    "top_error_endpoint": "/api/payments",
+    "first_ts": "2026-12-09T08:00:12Z",
+    "last_ts": "2026-12-09T16:44:03Z"
+  },
+  "remote": "remote/origin.git"
+}

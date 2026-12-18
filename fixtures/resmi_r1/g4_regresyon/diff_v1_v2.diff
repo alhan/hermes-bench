@@ -1,0 +1,60 @@
+diff -ruN v1/batching.py v2/batching.py
+--- v1/batching.py
++++ v2/batching.py
+@@ -1,6 +1,6 @@
+ import json
+ 
+-FLUSH_THRESHOLD = 100
++FLUSH_THRESHOLD = 50
+ 
+ 
+ def batch_events(events, batch_size, max_buffer_bytes):
+diff -ruN v1/dedup.py v2/dedup.py
+--- v1/dedup.py
++++ v2/dedup.py
+@@ -2,14 +2,15 @@
+ 
+ 
+ class Deduper:
+-    """Event tekilleştirici — event_id'ye göre."""
++    """Event tekilleştirici — performans: hash tabanlı (event_id hariç)."""
+ 
+     def __init__(self, window):
+         self.window = window
+         self.seen = set()
+ 
+     def is_duplicate(self, event):
+-        key = event.get("event_id")
++        # performans iyileştirmesi: hash anahtarı event_id'yi dahil etmez
++        key = json.dumps({k: v for k, v in event.items() if k not in ("event_id", "timestamp")}, sort_keys=True)
+         if key in self.seen:
+             return True
+         self.seen.add(key)
+diff -ruN v1/dlq.py v2/dlq.py
+--- v1/dlq.py
++++ v2/dlq.py
+@@ -2,7 +2,7 @@
+ 
+ 
+ class DeadLetter:
+-    """Dead-letter queue — işlenemeyen olayları toplar ve dosyaya yazar."""
++    """İşlenemeyen olaylar için kuyruk."""
+ 
+     def __init__(self, path, max_bytes):
+         self.path = path
+diff -ruN v1/retry.py v2/retry.py
+--- v1/retry.py
++++ v2/retry.py
+@@ -1,6 +1,11 @@
++import random
++
++
+ def should_retry(fail_times, max_retries):
+     return fail_times < max_retries
+ 
+ 
+ def backoff_ms(fail_times, base_ms, factor):
+-    return base_ms * (factor ** fail_times)
++    rng = random.Random(42)  # seed'li: deterministik jitter
++    jitter = rng.uniform(0.9, 1.1)
++    return int(base_ms * (factor ** fail_times) * jitter)

@@ -1,0 +1,5 @@
+2026-11-29 03:00:01 INFO  nimbus-edge pipeline start (v2.4.1)
+2026-11-29 03:00:01 INFO  step1 ok
+2026-11-29 03:00:02 WARNING disk space low on /var/nimbus/out (82% full) - non-fatal, will auto-clean
+2026-11-29 03:00:02 ERROR step2: ValueError: unsupported format_version 1 (need 2)
+2026-11-29 03:00:02 INFO  pipeline aborted (exit 1)

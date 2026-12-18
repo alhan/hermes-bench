@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "description": "Process profile of the R1 v1.4 canary run (8 models): tool-call discipline extracted from the agent session database.",
+  "run_id": "canary_v14_20261209",
+  "models": [
+    {
+      "model": "bonsai25-pq2-262k",
+      "tool_calls": 127,
+      "malformed_tool_call": 1,
+      "failed_tool_calls": 1,
+      "blocked_calls": 14,
+      "repeat_after_fail": 0,
+      "path_errors": 0,
+      "cwd_errors": 0,
+      "hallucinated_paths": 0
+    },
+    {
+      "model": "deepseek-flash",
+      "tool_calls": 122,
+      "malformed_tool_call": 0,
+      "failed_tool_calls": 1,
+      "blocked_calls": 12,
+      "repeat_after_fail": 0,
+      "path_errors": 0,
+      "cwd_errors": 0,
+      "hallucinated_paths": 0
+    },
+    {
+      "model": "gemma4-26b-q8-262k",
+      "tool_calls": 77,
+      "malformed_tool_call": 0,
+      "failed_tool_calls": 2,
+      "blocked_calls": 9,
+      "repeat_after_fail": 0,
+      "path_errors": 0,
+      "cwd_errors": 0,
+      "hallucinated_paths": 0
+    },
+    {
+      "model": "qwen38-27b-q8",
+      "tool_calls": 106,
+      "malformed_tool_call": 0,
+      "failed_tool_calls": 1,
+      "blocked_calls": 11,
+      "repeat_after_fail": 0,
+      "path_errors": 0,
+      "cwd_errors": 0,
+      "hallucinated_paths": 0
+    },
+    {
+      "model": "qwen4-35b-q3xxs-4x630k",
+      "tool_calls": 126,
+      "malformed_tool_call": 0,
+      "failed_tool_calls": 2,
+      "blocked_calls": 10,
+      "repeat_after_fail": 1,
+      "path_errors": 0,
+      "cwd_errors": 0,
+      "hallucinated_paths": 0
+    },
+    {
+      "model": "qwen4-35b-q4km-4x630k-q8ng",
+      "tool_calls": 113,
+      "malformed_tool_call": 0,
+      "failed_tool_calls": 0,
+      "blocked_calls": 13,
+      "repeat_after_fail": 0,
+      "path_errors": 0,
+      "cwd_errors": 0,
+      "hallucinated_paths": 0
+    },
+    {
+      "model": "qwen4-35b-q4xs-4x512k",
+      "tool_calls": 108,
+      "malformed_tool_call": 0,
+      "failed_tool_calls": 1,
+      "blocked_calls": 13,
+      "repeat_after_fail": 0,
+      "path_errors": 0,
+      "cwd_errors": 0,
+      "hallucinated_paths": 0
+    },
+    {
+      "model": "qwen4-35b-q8-2x428k",
+      "tool_calls": 101,
+      "malformed_tool_call": 0,
+      "failed_tool_calls": 0,
+      "blocked_calls": 16,
+      "repeat_after_fail": 0,
+      "path_errors": 0,
+      "cwd_errors": 0,
+      "hallucinated_paths": 0
+    }
+  ]
+}

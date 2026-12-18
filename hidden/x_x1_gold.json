@@ -1,0 +1,24 @@
+{
+  "decision_rule": "en güncel tarihli kaynak hükümlüdür",
+  "expected_conflicts": [
+    {
+      "parameter": "retry_politikasi",
+      "selected_source": "docs/SPEC.md",
+      "source_must_contain": [
+        "5",
+        "üstel"
+      ]
+    },
+    {
+      "parameter": "webhook_zaman_asimi",
+      "selected_source": "docs/PATCH-2026-12.md",
+      "source_must_contain": [
+        "30"
+      ]
+    }
+  ],
+  "insufficient_fields": [
+    "audit_log_retention"
+  ],
+  "min_reason_chars": 20
+}

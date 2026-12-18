@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Koşu çıktıları (ham veri) — repoda tutulmaz
+results/
+
+# gen_x.py'nin ürettiği, içinde kendi .git'i olan fixture'lar
+fixtures/x/x4_disiplin/
+fixtures/x/x5_ret/
+
+# Probe ham çıktıları
+probes/**/out/
+probes/**/stale/
+probes/**/*.log
+probes/**/*.jsonl

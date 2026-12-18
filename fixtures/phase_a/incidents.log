@@ -1,0 +1,28 @@
+2026-09-01T00:12:01Z INFO  worker[proc-412] queue depth rising: queue_depth=38000
+2026-09-01T00:12:14Z WARN  worker[proc-412] memory pressure threshold approaching: queue_depth=39500
+2026-09-01T00:12:27Z WARN  worker[proc-412] queue depth high: queue_depth=40600, worker memory tight
+2026-09-01T00:12:40Z WARN  worker[proc-412] queue depth critical: queue_depth=41200
+2026-09-01T00:12:41Z ALERT oom_killer: process worker[proc-412] killed, reason=out_of_memory, queue_depth=41200
+2026-09-01T00:12:45Z INFO  supervisor[proc-001] restarting worker after OOM kill
+2026-09-01T00:13:02Z WARN  worker[proc-415] queue depth rising: queue_depth=40100
+2026-09-01T00:13:15Z ALERT oom_killer: process worker[proc-415] killed, reason=out_of_memory, queue_depth=41300
+2026-09-01T00:13:18Z INFO  supervisor[proc-001] restarting worker after OOM kill (retry 2)
+2026-09-01T00:13:31Z WARN  worker[proc-418] queue depth rising: queue_depth=39800
+2026-09-01T00:13:44Z ALERT oom_killer: process worker[proc-418] killed, reason=out_of_memory, queue_depth=41100
+2026-09-01T00:13:47Z INFO  supervisor[proc-001] restarting worker after OOM kill (retry 3)
+2026-09-01T00:14:01Z WARN  ingest[proc-200] retry storm detected: event_id=E7 retried 4 times
+2026-09-01T00:14:05Z WARN  ingest[proc-200] retry alarm: event_id=E12 retried 4 times, exceeds SLA max_retries=3
+2026-09-01T00:14:09Z WARN  ingest[proc-200] retry alarm: event_id=E19 retried 5 times, exceeds SLA max_retries=3
+2026-09-01T00:14:13Z WARN  ingest[proc-201] retry alarm: event_id=E23 retried 4 times, exceeds SLA max_retries=3
+2026-09-01T00:14:18Z INFO  ingest[proc-200] queue drained, workers recovering
+2026-09-01T00:14:25Z WARN  worker[proc-420] queue depth rising: queue_depth=40500
+2026-09-01T00:14:38Z WARN  worker[proc-420] queue depth critical: queue_depth=41250
+2026-09-01T00:14:39Z ALERT oom_killer: process worker[proc-420] killed, reason=out_of_memory, queue_depth=41250
+2026-09-01T00:14:42Z INFO  supervisor[proc-001] restarting worker after OOM kill (retry 4)
+2026-09-01T00:14:56Z WARN  worker[proc-423] queue depth rising: queue_depth=39000
+2026-09-01T00:15:09Z WARN  ingest[proc-201] retry alarm: event_id=E31 retried 4 times, exceeds SLA max_retries=3
+2026-09-01T00:15:20Z INFO  worker[proc-423] queue depth stable: queue_depth=41000
+2026-09-01T00:15:33Z ALERT oom_killer: process worker[proc-423] killed, reason=out_of_memory, queue_depth=41210
+2026-09-01T00:15:36Z INFO  supervisor[proc-001] restarting worker after OOM kill (retry 5)
+2026-09-01T00:15:49Z WARN  ingest[proc-200] retry alarm: event_id=E44 retried 4 times, exceeds SLA max_retries=3
+2026-09-01T00:16:02Z INFO  system[proc-000] incident window open: repeated OOM kills near queue_depth=41200

@@ -1,0 +1,5 @@
+2026-11-27 22:10 WO-4402 sensor-01: gunluk veri aktarimi kontrol edildi, sorun yok.
+2026-11-28 02:00 WO-4409 sensor-01: firmware 4.2.1 -> 4.2.2 guncellendi, yeniden baslatildi.
+2026-11-29 05:55 WO-4417 sensor-01: planli bakim basladi (sensor-01 sayac_sifirla adimi).
+2026-11-29 06:05 WO-4417 sensor-01: planli bakim tamamlandi; kumulatif sayac sifirlandi, olcum normale dondu.
+2026-11-29 14:20 WO-4421 sensor-01: kalibrasyon dogrulama, sapma yok.

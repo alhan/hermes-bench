@@ -1,0 +1,5 @@
+2026-11-28 03:00:01 INFO  nimbus-edge pipeline start (v2.3.9)
+2026-11-28 03:00:01 WARNING csv row skipped: amount='N/A' (region bfs1)
+2026-11-28 03:00:02 ERROR step1: ValueError: could not convert string to float: 'N/A'
+2026-11-28 03:00:02 INFO  pipeline aborted (exit 1)
+2026-11-28 03:00:03 WARNING retry scheduled by supervisor (v2.3.x legacy)

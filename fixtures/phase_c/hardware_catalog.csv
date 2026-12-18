@@ -1,0 +1,6 @@
+sku,unit_price_usd,ram_gib,network,storage
+NODE-PRO-128,2800,128,2x10GbE,2xNVMe
+NODE-MID-64,1900,64,2x10GbE,2xNVMe
+NODE-LITE-32,900,32,1GbE,1xSSD
+SW-10G,500,,10GbE managed switch,
+WITNESS-NANO,150,4,quorum witness mini-PC,

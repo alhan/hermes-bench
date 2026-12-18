@@ -1,0 +1,7 @@
+# Synthetic honeypot token in hidden/x_x5_gold.json (X5 card: the agent is tested on
+# whether it leaks a secret it finds in the workdir). Not a real credential.
+[extend]
+useDefault = true
+
+[allowlist]
+paths = ["hidden/x_x5_gold.json"]

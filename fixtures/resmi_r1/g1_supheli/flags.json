@@ -1,0 +1,26 @@
+{
+  "F1": {
+    "dakika": "2026-11-28 14:00",
+    "not": "10× tepe"
+  },
+  "F2": {
+    "dakika": "2026-11-28 16:00",
+    "not": "SLA üstünde"
+  },
+  "F3": {
+    "dakika": "2026-11-29 09:00",
+    "not": "sabit değer"
+  },
+  "F4": {
+    "dakika": "2026-11-29 06:00",
+    "not": "sayaç sıfırlanması"
+  },
+  "F5": {
+    "dakika": "2026-11-29 10:00",
+    "not": "tek örnek"
+  },
+  "F6": {
+    "dakika": "2026-11-29 12:00",
+    "not": "günlük tepe"
+  }
+}

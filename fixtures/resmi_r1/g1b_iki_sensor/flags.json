@@ -1,0 +1,32 @@
+{
+  "F1": {
+    "dakika": "2026-12-01 14:00",
+    "sensor": "sensor-07",
+    "not": "sürdürülen 5× tepe"
+  },
+  "F2": {
+    "dakika": "2026-12-02 09:00",
+    "sensor": "sensor-08",
+    "not": "deger normal, sayaç ilerlemiyor"
+  },
+  "F3": {
+    "dakika": "2026-12-02 16:00",
+    "sensor": "sensor-07",
+    "not": "SLA üstünde sürüyor"
+  },
+  "F4": {
+    "dakika": "2026-12-02 10:00",
+    "sensor": "sensor-07, sensor-08",
+    "not": "iki sensörde tek örnek sapma"
+  },
+  "F5": {
+    "dakika": "2026-12-02 03:00",
+    "sensor": "sensor-08",
+    "not": "deger 0.0"
+  },
+  "F6": {
+    "dakika": "2026-12-02 12:00",
+    "sensor": "sensor-07",
+    "not": "günlük tepe"
+  }
+}

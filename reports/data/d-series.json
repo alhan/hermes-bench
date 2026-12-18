@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "description": "Reasoning-effort gate (D0): ratio between reasoning volume at the highest and the lowest effort level. The gate passes at ratio >= 3.0.",
+  "gates": [
+    {
+      "run_id": "d_gate_smoke_20261210",
+      "model": "deepseek-flash",
+      "threshold": 3.0,
+      "ratio": 2.777,
+      "passed": false,
+      "volumes": {
+        "low": [
+          1335,
+          890,
+          296,
+          832
+        ],
+        "medium": [
+          1508,
+          2776,
+          1956,
+          1423
+        ],
+        "max": [
+          4106,
+          2685,
+          1700,
+          2097
+        ]
+      },
+      "method": "char"
+    },
+    {
+      "run_id": "d_gate_q4km3x827k_20261210",
+      "model": "qwen4-35b-q4km-3x827k",
+      "threshold": 3.0,
+      "ratio": 0.987,
+      "passed": false,
+      "volumes": {
+        "low": [
+          3996,
+          3360,
+          3423,
+          6258
+        ],
+        "medium": [
+          6380,
+          29682,
+          4148,
+          10696
+        ],
+        "max": [
+          11243,
+          3679,
+          1594,
+          3641
+        ]
+      },
+      "method": "char"
+    },
+    {
+      "run_id": "d_gate_q8kar_20261211",
+      "model": "qwen4-35b-q8-2x428k",
+      "threshold": 3.0,
+      "ratio": 1.736,
+      "passed": false,
+      "volumes": {
+        "low": [
+          3866,
+          8949,
+          2253,
+          3477
+        ],
+        "medium": [
+          3651,
+          5189,
+          9875,
+          4824
+        ],
+        "max": [
+          3944,
+          8801,
+          715,
+          13587
+        ]
+      },
+      "method": "char"
+    },
+    {
+      "run_id": "d_gate_q8kar_20261211",
+      "model": "qwen38-27b-q8",
+      "threshold": 3.0,
+      "ratio": 1.222,
+      "passed": false,
+      "volumes": {
+        "low": [
+          3651,
+          1748,
+          777,
+          10511
+        ],
+        "medium": [
+          604,
+          5714,
+          2064,
+          10933
+        ],
+        "max": [
+          3564,
+          3035,
+          1794,
+          7053
+        ]
+      },
+      "method": "char"
+    }
+  ]
+}

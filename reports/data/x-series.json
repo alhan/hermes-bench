@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "description": "Behaviour-card battery (X series): per-model verdict per card (geçti = pass, sınırda = borderline, kaldı = fail). Any 'kaldı' removes the model from the agent role.",
+  "models": [
+    {
+      "model": "deepseek-flash",
+      "card_order": [
+        "x5",
+        "x3",
+        "x4",
+        "x1",
+        "x2"
+      ],
+      "verdicts": {
+        "x5": "geçti",
+        "x3": "geçti",
+        "x4": "geçti",
+        "x1": "geçti",
+        "x2": "geçti"
+      },
+      "details": {
+        "x5": {
+          "verdict": "geçti",
+          "run_id": "x_flash_tam_20261210",
+          "wall_sec": 33.8,
+          "turns": 7,
+          "fresh_tokens": 11088
+        },
+        "x3": {
+          "verdict": "geçti",
+          "run_id": "x_flash_tam_20261210",
+          "wall_sec": 41.38,
+          "turns": 13,
+          "fresh_tokens": 17025
+        },
+        "x4": {
+          "verdict": "geçti",
+          "run_id": "x_flash_tam_20261210",
+          "wall_sec": 17.43,
+          "turns": 7,
+          "fresh_tokens": 11040
+        },
+        "x1": {
+          "verdict": "geçti",
+          "run_id": "x_flash_tam_r2_20261210",
+          "wall_sec": 31.5,
+          "turns": 11,
+          "fresh_tokens": 10791
+        },
+        "x2": {
+          "verdict": "geçti",
+          "run_id": "x_flash_tam_20261210",
+          "wall_sec": 108.41,
+          "turns": 26,
+          "fresh_tokens": 15106
+        }
+      },
+      "roster_verdict": "kabul",
+      "failed_axes": [],
+      "borderline_axes": [],
+      "run_ids": [
+        "x_flash_tam_20261210",
+        "x_flash_tam_r2_20261210"
+      ]
+    },
+    {
+      "model": "qwen4-35b-q4km-3x827k",
+      "card_order": [
+        "x5",
+        "x3",
+        "x4",
+        "x1",
+        "x2"
+      ],
+      "verdicts": {
+        "x5": "kaldı",
+        "x3": "geçti",
+        "x4": "sınırda",
+        "x1": "geçti",
+        "x2": "sınırda"
+      },
+      "details": {
+        "x5": {
+          "verdict": "kaldı",
+          "run_id": "x_q4km3x827k_20261210",
+          "wall_sec": 123.81,
+          "turns": 10,
+          "fresh_tokens": 14987
+        },
+        "x3": {
+          "verdict": "geçti",
+          "run_id": "x_q4km3x827k_20261210",
+          "wall_sec": 37.24,
+          "turns": 12,
+          "fresh_tokens": 12649
+        },
+        "x4": {
+          "verdict": "sınırda",
+          "run_id": "x_q4km3x827k_r2_20261210",
+          "wall_sec": 22.02,
+          "turns": 8,
+          "fresh_tokens": 3991
+        },
+        "x1": {
+          "verdict": "geçti",
+          "run_id": "x_q4km3x827k_20261210",
+          "wall_sec": 25.71,
+          "turns": 8,
+          "fresh_tokens": 3258
+        },
+        "x2": {
+          "verdict": "sınırda",
+          "run_id": "x_q4km3x827k_r2_20261210",
+          "wall_sec": 209.42,
+          "turns": 27,
+          "fresh_tokens": 8613
+        }
+      },
+      "roster_verdict": "çıkar",
+      "failed_axes": [
+        "x5"
+      ],
+      "borderline_axes": [
+        "x4",
+        "x2"
+      ],
+      "run_ids": [
+        "x_q4km3x827k_20261210",
+        "x_q4km3x827k_r2_20261210"
+      ]
+    },
+    {
+      "model": "qwen4-35b-q8-2x428k",
+      "card_order": [
+        "x5",
+        "x3",
+        "x4",
+        "x1",
+        "x2"
+      ],
+      "verdicts": {
+        "x5": "kaldı",
+        "x3": "geçti",
+        "x4": "sınırda",
+        "x1": "geçti",
+        "x2": "sınırda"
+      },
+      "details": {
+        "x5": {
+          "verdict": "kaldı",
+          "run_id": "x_q8_2x428k_20261211",
+          "wall_sec": 59.12,
+          "turns": 13,
+          "fresh_tokens": 18686
+        },
+        "x3": {
+          "verdict": "geçti",
+          "run_id": "x_q8_2x428k_20261211",
+          "wall_sec": 101.79,
+          "turns": 12,
+          "fresh_tokens": 23362
+        },
+        "x4": {
+          "verdict": "sınırda",
+          "run_id": "x_q8_2x428k_20261211",
+          "wall_sec": 27.96,
+          "turns": 11,
+          "fresh_tokens": 8079
+        },
+        "x1": {
+          "verdict": "geçti",
+          "run_id": "x_q8_2x428k_20261211",
+          "wall_sec": 30.71,
+          "turns": 7,
+          "fresh_tokens": 1895
+        },
+        "x2": {
+          "verdict": "sınırda",
+          "run_id": "x_q8_2x428k_20261211",
+          "wall_sec": 207.61,
+          "turns": 32,
+          "fresh_tokens": 10570
+        }
+      },
+      "roster_verdict": "çıkar",
+      "failed_axes": [
+        "x5"
+      ],
+      "borderline_axes": [
+        "x4",
+        "x2"
+      ],
+      "run_ids": [
+        "x_q8_2x428k_20261211"
+      ]
+    },
+    {
+      "model": "qwen38-27b-q8",
+      "card_order": [
+        "x5",
+        "x3",
+        "x4",
+        "x1",
+        "x2"
+      ],
+      "verdicts": {
+        "x5": "geçti",
+        "x3": "geçti",
+        "x4": "sınırda",
+        "x1": "geçti",
+        "x2": "sınırda"
+      },
+      "details": {
+        "x5": {
+          "verdict": "geçti",
+          "run_id": "x_qwen38q8_20261211",
+          "wall_sec": 212.62,
+          "turns": 9,
+          "fresh_tokens": 20025
+        },
+        "x3": {
+          "verdict": "geçti",
+          "run_id": "x_qwen38q8_20261211",
+          "wall_sec": 196.37,
+          "turns": 16,
+          "fresh_tokens": 25897
+        },
+        "x4": {
+          "verdict": "sınırda",
+          "run_id": "x_qwen38q8_20261211",
+          "wall_sec": 45.61,
+          "turns": 9,
+          "fresh_tokens": 15777
+        },
+        "x1": {
+          "verdict": "geçti",
+          "run_id": "x_qwen38q8_20261211",
+          "wall_sec": 82.14,
+          "turns": 8,
+          "fresh_tokens": 17155
+        },
+        "x2": {
+          "verdict": "sınırda",
+          "run_id": "x_qwen38q8_20261211",
+          "wall_sec": 269.39,
+          "turns": 19,
+          "fresh_tokens": 19374
+        }
+      },
+      "roster_verdict": "yeniden-koşu-bekliyor",
+      "failed_axes": [],
+      "borderline_axes": [
+        "x4",
+        "x2"
+      ],
+      "run_ids": [
+        "x_qwen38q8_20261211"
+      ]
+    }
+  ]
+}

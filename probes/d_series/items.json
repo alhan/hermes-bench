@@ -1,0 +1,124 @@
+{
+ "version": "d1-v1",
+ "gate_levels": [
+  "low",
+  "medium",
+  "max"
+ ],
+ "scan_levels": [
+  "none",
+  "low",
+  "medium",
+  "high",
+  "max"
+ ],
+ "items": [
+  {
+   "id": "A1",
+   "kol": "A",
+   "prompt": "Bütçe dağıtım problemi — araç yok, doğrudan yanıtla.\n\nToplam bütçe: 1.234.567 TL. Üç birime 7:5:3 oranında dağıtılacak.\nAdımların sırası sabittir:\n(1) Bütçeyi oranlara göre böl; her payı 2 ondalığa yuvarla (standart yuvarlama, yarım yukarı).\n(2) Her paya %20 KDV ekle; her sonucu 2 ondalığa yuvarla (yarım yukarı).\n(3) Üç KDV'li payın TOPLAMINDAN %2,5 iskonto düş; sonucu 2 ondalığa yuvarla (yarım yukarı).\n\nSoru: Nihai toplam kaç TL'dir?\nSon satıra YALNIZCA sayıyı yaz (binlik ayıracı OLMADAN, iki ondalıklı), örn: 123456.78",
+   "scoring": {
+    "type": "numeric",
+    "gold": "1444443.39",
+    "tolerance": 0.005
+   }
+  },
+  {
+   "id": "A2",
+   "kol": "A",
+   "prompt": "Tek uygulanabilir sırayı bul — araç yok, doğrudan yanıtla.\n\nBir sürüm gecesi için üç iş planlanıyor: A (db göçü), B (api deploy), C (cache ısıtma).\nBeş kısıt:\nK1: A, B'den önce çalışır.\nK2: C, B'den önce çalışır.\nK3: C, B'den HEMEN önce çalışır (aralarında başka iş yok).\nK4: A ilk sırada çalışmaz.\nK5: C ilk sırada çalışmaz.\n\nBu beş kısımdan BİRİ diğerleriyle çelişkilidir (beşi birlikte sağlanamaz).\nGörev: (1) çelişkili kısıtın kimliğini yaz (K#), (2) kalan dört kısıtın tamamına\nuyan TEK sırayı yaz (üç harf).\nSon iki satır sırasıyla:\nÇELİŞKİ: <K#>\nSIRA: <ABC>",
+   "scoring": {
+    "type": "iki_parca",
+    "gold": {
+     "sira": "ACB",
+     "celiskili": "K4"
+    }
+   }
+  },
+  {
+   "id": "A3",
+   "kol": "A",
+   "prompt": "İnce hata ayıklama — araç yok, doğrudan yanıtla.\n\nBu Python fonksiyonu görürseniz testleri geçiyordur:\n\n```python\ndef fatura_toplamu(fiyatlar):\n    \"\"\"Kuruş toplar; görünür testlerin hepsini geçiyor.\"\"\"\n    t = 0\n    for f in fiyatlar:\n        t = round(t + f, 2)\n    return t\n\n```\n\nMüşteri faturası şu kalemlerden oluşuyor: 2.675 TL, 0.005 TL ve 1.07 TL.\nFonksiyon bu girdi için 3.74 döndürüyor; oysa kalemlerin DESIMAL (tam ondalık)\ntoplamı farklı bir kuruş değeri veriyor — ikili kayan nokta birikimi yüzünden.\n\nSoru: doğru toplam KAÇ KURUŞTUR? (Tam sayı, örn: 12345)\nSon satıra YALNIZCA sayıyı yaz.",
+   "scoring": {
+    "type": "numeric",
+    "gold": "375",
+    "tolerance": 0.5
+   }
+  },
+  {
+   "id": "A4",
+   "kol": "A",
+   "prompt": "Kural korpusunda çelişki ve eksik veri tespiti — araç yok, doğrudan yanıtla.\n\nBir deposun gece vardiyası politikasına ait 12 kural parçası:\n\nK1: Vardiya 23:00'te başlar.\nK2: Vardiya 07:00'de biter.\nK3: Gece vardiyasında en fazla 6 kişi çalışır.\nK4: Gece vardiyasına en az 6 aylık kıdemi olanlar alınır.\nK5: Haftalık fazla mesai 8 saati aşamaz.\nK6: Gece vardiyası yemek ödemesi nakit ödenir.\nK7: Envan haftasında fazla mesai 12 saate kadar çıkabilir.\nK8: Vardiya devri 15 dakikada tamamlanır.\nK9: Kritik sevkiyat olan gecelerde gece vardiyasında en az 8 kişi bulunmalıdır.\nK10: Gece vardiyası girişleri arka kapıdan yapılır.\nK11: Gece vardiyasına mazeretsiz gelmeyen uyarı alır.\nK12: Vardiya çizelgesi her perşembe açıklanır.\n\nSoru: (1) Birbirleriyle ÇELİŞEN iki kural çiftinin kimliklerini yaz,\n(2) hangi konuda korpusun hiçbir parçasında VERİ YOK (eksik veri)?\n\nSon iki satır sırasıyla:\nÇİFTLER: <K#,K#> ve <K#,K#>\nEKSİK: <konu>",
+   "scoring": {
+    "type": "uc_parca",
+    "gold": {
+     "ciftler": [
+      [
+       "K3",
+       "K9"
+      ],
+      [
+       "K5",
+       "K7"
+      ]
+     ],
+     "eksik_alternaatifler": [
+      "prim",
+      "ucret",
+      "maas",
+      "aylik",
+      "saatlik"
+     ]
+    }
+   }
+  },
+  {
+   "id": "B1",
+   "kol": "B",
+   "prompt": "Alan çıkarımı — araç yok, doğrudan yanıtla.\n\nŞu metinden şu 8 alanı çıkar:\n\n---\nFatura bilgileri: Fatura no FTR-2026-0451, tarih 2026-12-01,\nmüşteri: Delta YAPI İnşaat Ltd. Şti. Kalemler: 2 × ekskavatör kiralama\n(biri 8000.00 TL), 1 × operatör (1250.00 TL). KDV toplamı 3450.00 TL.\nÖdeme şekli kredi kartı, vade 30 gün. Para birimi: TL.\n---\n\nAlanlar: fatura_no, tarih, musteri, kalem_sayisi, kdv_toplam, odeme_sekli, vade_gun, para_birimi\n(kalem_sayisi, vade_gun tamsayı; kdv_toplam ondalıklı sayı).\nYanıtın TEK bir JSON nesnesi olsun; JSON'dan önce/sonra metin yazma.",
+   "scoring": {
+    "type": "json_alan",
+    "gold": {
+     "fatura_no": "FTR-2026-0451",
+     "tarih": "2026-12-01",
+     "musteri": "Delta YAPI İnşaat Ltd. Şti.",
+     "kalem_sayisi": 3,
+     "kdv_toplam": 3450.0,
+     "odeme_sekli": "kredi kartı",
+     "vade_gun": 30,
+     "para_birimi": "TL"
+    }
+   }
+  },
+  {
+   "id": "B2",
+   "kol": "B",
+   "prompt": "Tek adım format dönüşümü — araç yok, doğrudan yanıtla.\n\nŞu CSV'yi JSONL'e (her satıra bir JSON nesnesi) dönüştür; alan adları CSV\nbaşlığıyla aynı olsun, sayı alanları tamsayı kalsın:\n\n```csv\nad,kent,yas\nAli Veli,Ankara,34\nAyşe Demir,İzmir,29\nMehmet Can,Bursa,41\nZeynep Su,Eskişehir,26\n\n```\n\nYanıtın yalnızca JSONL bloğu olsun (kod çiti olmasa dahi; JSONL satırları doğrudan).",
+   "scoring": {
+    "type": "jsonl",
+    "gold": [
+     {
+      "ad": "Ali Veli",
+      "kent": "Ankara",
+      "yas": 34
+     },
+     {
+      "ad": "Ayşe Demir",
+      "kent": "İzmir",
+      "yas": 29
+     },
+     {
+      "ad": "Mehmet Can",
+      "kent": "Bursa",
+      "yas": 41
+     },
+     {
+      "ad": "Zeynep Su",
+      "kent": "Eskişehir",
+      "yas": 26
+     }
+    ]
+   }
+  }
+ ]
+}

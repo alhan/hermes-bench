@@ -1,0 +1,5 @@
+2026-11-30 21:40 WO-5120 sensor-07: gunluk veri aktarimi kontrol edildi, sorun yok.
+2026-12-01 02:30 WO-5126 sensor-08: kalibrasyon oncesi referans olcumu alindi.
+2026-12-02 02:55 WO-5126 sensor-08: planli kalibrasyon basladi (03:00-04:00).
+2026-12-02 04:05 WO-5126 sensor-08: kalibrasyon tamamlandi; pencere boyunca deger 0.0 yazar, beklenen davranis.
+2026-12-02 18:10 WO-5131 sensor-07: hat denetimi, sapma yok.

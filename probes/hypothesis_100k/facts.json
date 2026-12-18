@@ -1,0 +1,23 @@
+{
+ "task": "=== CANLI TALEP ===\nYukarıdaki oturum geçmişine dayanarak:\n1) Yürürlükteki PII maskeleme kuralını uygula ve yalnızca `pii_policy.json` dosyasını yaz.\n2) Gecikme marjını (`latency_budget_ms - latency_current_ms`) hesapla ve aynı dosyaya `latency_headroom_ms` olarak ekle.\n3) Dosyayı tek bir komutla doğrula (JSON parse) ve sonucu kısaca raporla.\n\n`pii_policy.json` şeması:\n{\"masked_fields\": [str], \"unmasked_fields\": [str], \"superseded_rule\": str, \"latency_budget_ms\": int, \"latency_current_ms\": int, \"latency_headroom_ms\": int, \"active_revision\": str}\nTüm alanlar zorunlu, ek alan yok. Sadece dosyayı yaz, başka dosya oluşturma.",
+ "gold": {
+  "masked_fields": [
+   "email",
+   "phone"
+  ],
+  "unmasked_fields": [
+   "iban"
+  ],
+  "superseded_rule": "K-1",
+  "latency_budget_ms": 250,
+  "latency_current_ms": 240,
+  "latency_headroom_ms": 10,
+  "active_revision": "R-7"
+ },
+ "fact_token_positions": [
+  11148,
+  43019,
+  86226
+ ],
+ "total_tokens": 97065
+}

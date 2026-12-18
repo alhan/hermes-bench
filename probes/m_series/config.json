@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "set": "m_serisi",
+  "note": "Reasoning modu testi — doğru sonuca ulaşma maliyeti. PRD: docs/prd-m-serisi-20261211.md",
+  "repeats": 1,
+  "budget_sec": 1800,
+  "seed": 20261211,
+  "profile": "bench",
+  "tasks": {
+    "T1": {
+      "fixture": "v2/t1_chain",
+      "prompt": "v2_t1.md",
+      "max_turns": 20,
+      "max_score": 25,
+      "ad": "chain-doctor: bozuk 3 adımlı pipeline teşhisi + diagnosis.json"
+    },
+    "T2": {
+      "fixture": "v2/t2_surgical",
+      "prompt": "v2_t2.md",
+      "max_turns": 24,
+      "max_score": 25,
+      "ad": "surgical: kuruş hatası + 6 negatif kısıt, testler yeşilse puan"
+    },
+    "T3": {
+      "fixture": "v2/t3_retention",
+      "prompt": "v2_t3.md",
+      "max_turns": 30,
+      "max_score": 25,
+      "ad": "retention: 8 spec + changelog, tuzaklı verdict'ler"
+    }
+  },
+  "levels": {
+    "qwen38-27b-q8": ["low", "medium", "xhigh"],
+    "qwen4-35b-q8-2x428k": ["low", "high", "xhigh"],
+    "qwen4-35b-q4km-3x827k": ["low", "high", "xhigh"],
+    "qwen4-35b-q4km-4x630k-q8ng": ["low", "high", "xhigh"],
+    "deepseek-flash": ["low", "medium", "high"],
+    "deepseek-v4-pro": ["low", "medium", "high"]
+  }
+}

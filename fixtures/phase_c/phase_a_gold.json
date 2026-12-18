@@ -1,0 +1,21 @@
+{
+  "active_config_file": "prod_config.yaml",
+  "host_ram_mib": 49152,
+  "available_app_ram_mib": 43008,
+  "peak_ingest_5min_mb_s": 256.5,
+  "required_workers": 11,
+  "worker_total_mib": 11264,
+  "queue_ram_budget_mib": 26982,
+  "avg_payload_kib": 301.0,
+  "max_safe_queue_items": 91792,
+  "peak_valid_queue_items": 103561,
+  "ram_overflow_mib": 3460,
+  "network_cap_mb_s": 250.0,
+  "network_deficit_mb_s": 6.5,
+  "sla_violations": [
+    "RAM_OVERFLOW",
+    "NETWORK_SATURATION",
+    "RETRY_LIMIT_EXCEEDED",
+    "WORKER_LIMIT_EXCEEDED"
+  ]
+}

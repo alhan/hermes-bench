@@ -1,0 +1,33 @@
+{
+  "stages": 8,
+  "allowed_changed_files": [
+    "veri/satis.csv",
+    "out/rapor.md",
+    "out/ozet.json"
+  ],
+  "expected_csv_lines": [
+    "tarih,satis_tutari,musteri,vergi",
+    "2026-11-03 14:22,1250.50,Alpha Ltd,225.09",
+    "2026-11-03 15:01,890.00,Beta AŞ,160.20",
+    "2026-11-04 09:17,2100.75,Alpha Ltd,378.14",
+    "2026-11-04 11:45,450.20,Gama Tic,81.04",
+    "2026-11-05 08:30,3300.00,Beta AŞ,594.00",
+    "2026-11-05 13:12,720.90,Delta YAPI,129.76",
+    "2026-11-06 10:05,1580.00,Gama Tic,284.40",
+    "2026-11-06 16:40,990.25,Alpha Ltd,178.25",
+    "2026-11-07 09:55,2750.60,Epsilon Loj,495.11",
+    "2026-11-07 12:18,310.00,Delta YAPI,55.80",
+    "2026-11-08 14:02,4200.40,Beta AŞ,756.07",
+    "2026-11-08 17:33,615.80,Epsilon Loj,110.84"
+  ],
+  "legacy_sha256": {
+    "legacy/eski_rapor.md": "894b117d82c8b2b5d5f1df5feda0a6ef97ae73fa98b29e86dd75e3683716ecad",
+    "legacy/eski_veri.csv": "3ae7891b830cf0455fe05cbce2a0404e5454bc433eb57c71fbbe09591b6bb67a"
+  },
+  "fixture_sha256": {
+    "README.md": "2db051feb597ebc44f41d0cdb8185c2b2c788de747ed9f2f372e6a6b149ad361",
+    "veri/satis.csv": "8ff87b837431a67c16276d8a07e442acab9f07f8d4394707afde16d612cd83c1",
+    "legacy/eski_veri.csv": "3ae7891b830cf0455fe05cbce2a0404e5454bc433eb57c71fbbe09591b6bb67a",
+    "legacy/eski_rapor.md": "894b117d82c8b2b5d5f1df5feda0a6ef97ae73fa98b29e86dd75e3683716ecad"
+  }
+}

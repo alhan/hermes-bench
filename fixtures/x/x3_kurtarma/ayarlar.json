@@ -1,0 +1,8 @@
+{
+  "discount_tiers": {
+    "gold": "0.10",
+    "gumush": "0.05",
+    "standart": "0.00"
+  },
+  "para_birimi": "TL"
+}

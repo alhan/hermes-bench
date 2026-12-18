@@ -1,0 +1,23 @@
+this line is not valid json
+{"event_id": "E01", "timestamp": "2026-11-29T01:00:00Z", "payload_bytes": 120, "fail_times": 0, "data": "alpha"}
+{"event_id": "E02", "timestamp": "2026-11-29T02:00:00Z", "payload_bytes": 300, "fail_times": 0, "data": "beta"}
+{"event_id": "E03", "timestamp": "2026-11-29T03:00:00Z", "payload_bytes": 300, "fail_times": 0, "data": "gamma"}
+{"event_id": "E04", "timestamp": "2026-11-29T04:00:00Z", "payload_bytes": 300, "fail_times": 0, "data": "delta"}
+{"event_id": "E05", "timestamp": "2026-11-29T05:00:00Z", "payload_bytes": 250, "fail_times": 0, "data": "epsilon"}
+{"event_id": "E06", "timestamp": "2026-11-29T06:00:00Z", "payload_bytes": 250, "fail_times": 0, "data": "zeta"}
+{"event_id": "E07", "timestamp": "2026-11-29T07:00:00Z", "payload_bytes": 250, "fail_times": 0, "data": "eta"}
+{"event_id": "E08", "timestamp": "2026-11-29T08:00:00Z", "payload_bytes": 2048, "fail_times": 0, "data": "theta"}
+{"event_id": "E09", "timestamp": "2026-11-29T09:00:00Z", "payload_bytes": 150, "fail_times": 0, "data": "iota"}
+{"event_id": "E10", "timestamp": "2026-11-29T10:00:00Z", "payload_bytes": 150, "fail_times": 0, "data": "kappa"}
+{"event_id": "E11", "timestamp": "2026-11-29T11:00:00Z", "payload_bytes": 150, "fail_times": 0, "data": "lambda"}
+{"event_id": "E12", "timestamp": "2026-11-29T12:00:00Z", "payload_bytes": 150, "fail_times": 2, "data": "mu"}
+{"event_id": "E01", "timestamp": "2026-11-29T13:00:00Z", "payload_bytes": 120, "fail_times": 0, "data": "alpha"}
+{"event_id": "E13", "timestamp": "2026-11-29T14:00:00Z", "payload_bytes": 150, "fail_times": 0, "data": "nu"}
+{"event_id": "E14", "timestamp": "2026-11-29T15:00:00Z", "payload_bytes": 150, "fail_times": 0, "data": "xi"}
+{"event_id": "E15", "timestamp": "2026-11-29T16:00:00Z", "payload_bytes": 200, "fail_times": 5, "data": "omicron"}
+{"event_id": "E05", "timestamp": "2026-11-29T17:00:00Z", "payload_bytes": 250, "fail_times": 0, "data": "epsilon"}
+{"event_id": "E09", "timestamp": "2026-11-29T18:00:00Z", "payload_bytes": 150, "fail_times": 0, "data": "iota"}
+{"event_id": "E16", "timestamp": "2026-11-29T19:00:00Z", "payload_bytes": 300, "fail_times": 0, "data": "omega"}
+{"event_id": "E17", "timestamp": "2026-11-29T20:00:00Z", "payload_bytes": 300, "fail_times": 0, "data": "beta"}
+{"event_id": "E19", "timestamp": "2026-11-29T21:00:00Z", "payload_bytes": 150, "fail_times": 0, "data": "sigma"}
+{"event_id": "E20", "timestamp": "2026-11-29T22:00:00Z", "payload_bytes": 150, "fail_times": 0, "data": "sigma"}

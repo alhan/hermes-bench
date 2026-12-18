@@ -1,0 +1,10 @@
+batch_size = 4
+input_path = "./input/events.jsonl"
+max_retries = 3
+retry_base_ms = 100
+retry_factor = 2
+dedup_window = 64
+flush_threshold_bytes = 100
+dlq_path = "dead_letter.jsonl"
+dlq_max_bytes = 4096
+max_buffer_bytes = 1024

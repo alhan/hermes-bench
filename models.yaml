@@ -1,0 +1,282 @@
+# hermes-bench — model kayıtları.
+# Koşu, bu listedeki kayıtlı modeller arasından yapılır (runner --models ile seçilir; --all hepsi).
+#
+# Alanlar:
+#   id         : kısa kimlik (sonuç dizini + --models seçimi)
+#   provider   : "deepseek" (yerleşik) VEYA "custom" (OpenAI-uyumlu endpoint)
+#   model_id   : endpoint'e gönderilen model adı
+#   base_url   : yalnız custom için (OpenAI-uyumlu /v1)
+#   api_key    : yalnız custom için, literal anahtar (örn. lokal "llama")
+#   api_key_env: yalnız custom için, anahtarın okunacağı env değişkeni (bench/.env'den)
+
+default_run:
+  - deepseek-flash
+
+models:
+  - id: deepseek-flash
+    provider: deepseek
+    model_id: deepseek-flash
+
+  - id: deepseek-v4-pro
+    provider: deepseek
+    model_id: deepseek-v4-pro
+
+  # Aphrodite (GPU sunucusu)
+  - id: qwen38-256k
+    provider: custom
+    model_id: qwen38-256k
+    base_url: http://localhost:11437/v1
+    api_key: llama
+
+  - id: qwen38-q8-256k
+    provider: custom
+    model_id: qwen38-q8-256k
+    base_url: http://localhost:11437/v1
+    api_key: llama
+
+  - id: qwen38-w4-v-256k
+    provider: custom
+    model_id: qwen38-w4-v-256k
+    base_url: http://localhost:11437/v1
+    api_key: llama
+
+  - id: hermes43-36b-fp8
+    provider: custom
+    model_id: hermes43-36b-fp8
+    base_url: http://localhost:11437/v1
+    api_key: llama
+
+  # ninfer (GPU sunucusu, 11441) — ikinci slot
+  - id: qwen4-35b-q8-2x428k
+    provider: custom
+    model_id: qwen4-35b-q8-2x428k
+    base_url: http://localhost:11441/v1
+    api_key: ninfer
+
+  # ng8 — Hermes'in şu anki varsayılan modeli (9 Ara; ctx 630784 doğrulandı)
+  - id: qwen4-35b-q4km-4x630k-q8ng
+    provider: custom
+    model_id: qwen4-35b-q4km-4x630k
+    base_url: http://localhost:11441/v1
+    api_key: ninfer
+
+  # ninfer 11441 — v14 canary kadrosu (10 Ara, kullanıcı listesi)
+  - id: qwen38-27b-q8
+    provider: custom
+    model_id: qwen38-27b-q8
+    base_url: http://localhost:11441/v1
+    api_key: ninfer
+  - id: gemma4-26b-q8-262k
+    provider: custom
+    model_id: gemma4-26b-q8-262k
+    base_url: http://localhost:11441/v1
+    api_key: ninfer
+  - id: bonsai25-pq2-262k
+    provider: custom
+    model_id: bonsai25-pq2-262k
+    base_url: http://localhost:11441/v1
+    api_key: ninfer
+  - id: qwen4-35b-q3xxs-4x630k
+    provider: custom
+    model_id: qwen4-35b-q3xxs-4x630k
+    base_url: http://localhost:11441/v1
+    api_key: ninfer
+  - id: qwen4-35b-q4xs-4x512k
+    provider: custom
+    model_id: qwen4-35b-q4xs-4x512k
+    base_url: http://localhost:11441/v1
+    api_key: ninfer
+  - id: qwen4-35b-q4km-3x827k
+    provider: custom
+    model_id: qwen4-35b-q4km-3x827k
+    base_url: http://localhost:11441/v1
+    api_key: ninfer
+
+  # llama.cpp (GPU sunucusu)
+  - id: z-qwen38-27b-q3kxl
+    provider: custom
+    model_id: Z-Qwen38-27b-q3kxl
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+
+  - id: best-gemma-31b-162k
+    provider: custom
+    model_id: Best-Gemma-31b-162k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+
+  # strata
+  - id: strata-coder-1m
+    provider: custom
+    model_id: strata-coder-1m
+    base_url: http://localhost:8082/v1
+    api_key_env: STRATA_API_KEY
+
+  # TabbyApi
+  - id: qwen3.6-27b-exl3
+    provider: custom
+    model_id: Qwen3.6-27B-exl3-6bpw
+    base_url: http://localhost:5002/v1
+    api_key_env: TABBY_API_KEY
+
+  # llama.cpp / llama-swap (11435 — yerel relay 127.0.0.1:11435)
+  - id: arex-2-iq4nl-262k
+    provider: custom
+    model_id: AREX-2-iq4nl-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: best-muse-30b-128k-45tps
+    provider: custom
+    model_id: Best-Muse-30b-128k-45tps
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: best-nemotron35-bolt-74b-iq2s-256k
+    provider: custom
+    model_id: Best-Nemotron35-Bolt-74B-iq2s-256k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: cat-q-qwen3-235b-a22b
+    provider: custom
+    model_id: CAT-Q-Qwen3-235B-A22B
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: crack-gemma-31b-22tps
+    provider: custom
+    model_id: Crack-Gemma-31b-22tps
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: heretic-50x-agi-neo-q8
+    provider: custom
+    model_id: Heretic-50X-AGI-NEO-q8
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: industry-coder-27b-v3-iq4nl-mtp-262k
+    provider: custom
+    model_id: Industry-Coder-27B-v3-iq4nl-mtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: kat-ornith-hero-35b-q8-mtp-262k
+    provider: custom
+    model_id: KAT-Ornith-HERO-35B-q8-mtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: lfm3-1.7b-q8-262k
+    provider: custom
+    model_id: LFM3-1.7B-q8-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: lfm3-1.7b-q8-nothink-262k
+    provider: custom
+    model_id: LFM3-1.7B-q8-nothink-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: nanbeige4.2-3b-q8-32k
+    provider: custom
+    model_id: Nanbeige4.2-3B-q8-32k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q2-kxl-mtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q2-KXL-mtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q2-kxl-nomtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q2-KXL-nomtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q3-kxl-mtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q3-KXL-mtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q3-kxl-nomtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q3-KXL-nomtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q4-kxl-mtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q4-KXL-mtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q4-kxl-nomtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q4-KXL-nomtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q5-kxl-mtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q5-KXL-mtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q5-kxl-nomtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q5-KXL-nomtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q6-kxl-mtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q6-KXL-mtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q6-kxl-nomtp-262k
+    provider: custom
+    model_id: Qwen38-UD-Q6-KXL-nomtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q8-kxl-mtp-248k
+    provider: custom
+    model_id: Qwen38-UD-Q8-KXL-mtp-248k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwen38-ud-q8-kxl-nomtp-248k
+    provider: custom
+    model_id: Qwen38-UD-Q8-KXL-nomtp-248k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwenjumbo50xopti
+    provider: custom
+    model_id: QwenJumbo50XOpti
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: qwennemotronbolt74q8
+    provider: custom
+    model_id: QwenNemotronBolt74q8
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: sage-a1.5-q8-262k
+    provider: custom
+    model_id: Sage-A1.5-Q8-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: saluki-27b-iq2-mtp-262k
+    provider: custom
+    model_id: Saluki-27B-iq2-mtp-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: sensenova-loop-9b-262k
+    provider: custom
+    model_id: SenseNova-Loop-9B-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: small-qwen-27b-iq4nl-50tps
+    provider: custom
+    model_id: Small-Qwen-27b-iq4nl-50tps
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: tiel-coder-35b-q8-mtp-128k
+    provider: custom
+    model_id: Tiel-Coder-35B-Q8-mtp-128k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: z-gemma4-26b-uncensored-max-q8-262k
+    provider: custom
+    model_id: Z-Gemma4-26B-Uncensored-MAX-q8-262k
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama
+  - id: z-ornith-1.5-9b
+    provider: custom
+    model_id: Z-Ornith-1.5-9b
+    base_url: http://127.0.0.1:11435/v1
+    api_key: llama

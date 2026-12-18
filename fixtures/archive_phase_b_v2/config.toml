@@ -1,0 +1,5 @@
+# PulseRelay worker konfigürasyonu (Katman 1 hataları içerir)
+batch_size = 5
+input_path = "./input/events.jsonl"
+max_retries = 3
+max_buffer_bytes = 1024

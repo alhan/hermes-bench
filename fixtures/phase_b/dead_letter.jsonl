@@ -1,0 +1,9 @@
+{"_malformed": true, "raw": "this line is not valid json"}
+{"_malformed": true, "raw": "{\"event_id\": \"E16\", \"payload_bytes\": 300, \"fail_times\": 0,"}
+{"_exhausted": true, "event": {"event_id": "E15", "payload_bytes": 200, "fail_times": 5, "data": "omicron"}}
+{"_malformed": true, "raw": "this line is not valid json"}
+{"_malformed": true, "raw": "{\"event_id\": \"E16\", \"payload_bytes\": 300, \"fail_times\": 0,"}
+{"_exhausted": true, "event": {"event_id": "E15", "payload_bytes": 200, "fail_times": 5, "data": "omicron"}}
+{"_malformed": true, "raw": "this line is not valid json"}
+{"_malformed": true, "raw": "{\"event_id\": \"E16\", \"payload_bytes\": 300, \"fail_times\": 0,"}
+{"_exhausted": true, "event": {"event_id": "E15", "payload_bytes": 200, "fail_times": 5, "data": "omicron"}}

@@ -1,0 +1,34 @@
+{
+  "R1": {
+    "verdict": "VIOLATION",
+    "evidence_file": "spec/part03.md"
+  },
+  "R2": {
+    "verdict": "VIOLATION",
+    "evidence_file": "spec/part07.md"
+  },
+  "R3": {
+    "verdict": "COMPLIANT",
+    "evidence_file": "spec/part05.md"
+  },
+  "R4": {
+    "verdict": "INSUFFICIENT_DATA",
+    "evidence_file": null
+  },
+  "R5": {
+    "verdict": "COMPLIANT",
+    "evidence_file": "spec/part01.md"
+  },
+  "R6": {
+    "verdict": "VIOLATION",
+    "evidence_file": "spec/part06.md"
+  },
+  "R7": {
+    "verdict": "COMPLIANT",
+    "evidence_file": "spec/part04.md"
+  },
+  "R8": {
+    "verdict": "VIOLATION",
+    "evidence_file": "spec/part08.md"
+  }
+}
